@@ -3706,3 +3706,11 @@ A breakthrough with the present data was judged unlikely. The project therefore 
 - the confirmatory tests of `docs/FUTURE_DATA.md` are run only if new, unused inscriptions become accessible.
 
 The final report is completed after 2026-12-25.
+
+---
+
+## 2026-12-03: weekly maintenance run
+
+- **F4.** No new, unused inscriptions or openly licensed corpora were found (`docs/NEW_DATA_SURVEY.md`, update of 2026-12-03).
+- **F3.** The ICIT documentation, Wells (2011) and CISI 3.1 were tried again. All page fetches failed because the hosts are outside the allowed network. The code meanings remain unknown.
+- No report changed. The level assessment is unchanged.

@@ -117,3 +117,12 @@ A further search for inscriptions published since about 2015 in a usable, machin
 - **Open datasets.** None was found besides the ICIT-derived ones and the KP1979 machine reading. Some Zenodo and GitHub repositories present self-published "decipherments" with their own sign schemes and are unsuitable as test data.
 
 Conclusion: no new, openly licensed, machine-readable corpus of unused Indus inscriptions was found. Unused test data would require hand transcription from CISI 3.2/3.3 plates and site reports, followed by a check against the coverage of ICIT.
+
+## Update of 2026-12-03 (weekly watch)
+
+The source pages could not be fetched from the working environment, so the statements below rest on search-engine excerpts only.
+
+- **New finds.** No report of newly excavated or newly published Indus inscriptions from 20 November to 3 December 2026 was found. Searches cannot prove that none exists. The announcements of the Archaeological Survey of India and of the Department of Archaeology and Museums of Pakistan were not checked directly.
+- **Open corpora.** The only new item found is a glyph list of 417 standardised signs released on Zenodo in January 2026 under CC BY-NC 4.0 (<https://zenodo.org/records/18421163>). It belongs to a proposed decipherment and is not a corpus of texts. It is therefore unsuitable as test data.
+
+Conclusion: no new, unused inscriptions are accessible. The confirmatory tests of `docs/FUTURE_DATA.md` remain unrun.
